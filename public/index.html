@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Voicedesk | Case review</title>
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect width="34" height="34" rx="10" fill="#126755" />
+        <path
+          stroke="white"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          d="M7 15v4m5-9v14m5-18v22m5-16v10m5-7v4"
+        /></svg
+      ><strong>voicedesk</strong><span class="sub">Case review</span
+      ><small>Synthetic calls only</small>
+    </header>
+    <div class="bar">
+      <h1>Review queue</h1>
+      <select id="scenario" aria-label="Call scenario"></select
+      ><button id="simulate">+ Simulate call</button>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <main>
+      <aside>
+        <div class="filters">
+          <select aria-label="Queue filter" id="filter">
+            <option value="all">All calls</option>
+            <option value="pending">Pending</option>
+            <option value="handoff">Escalated</option>
+            <option value="filed">Filed</option></select
+          ><button id="refresh">Refresh</button>
+        </div>
+        <div id="list"></div>
+      </aside>
+      <section id="detail" aria-live="polite"></section>
+    </main>
+  </body>
+</html>
